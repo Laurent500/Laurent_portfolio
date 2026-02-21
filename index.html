@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FANOMEZANTSOA Andriniaina Laurent | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logos">
+      <div class="logo-ticker">
+        <div class="logo-track">
+          <img src="logo.png" alt="Logo EMIT" class="nav-logo logo-white-bg"/>
+          <img src="uf.png" alt="Logo UF" class="nav-logo logo-white-bg"/>
+          <img src="logo.png" alt="Logo EMIT" class="nav-logo logo-white-bg"/>
+          <img src="uf.png" alt="Logo UF" class="nav-logo logo-white-bg"/>
+          <img src="logo.png" alt="Logo EMIT" class="nav-logo logo-white-bg"/>
+          <img src="uf.png" alt="Logo UF" class="nav-logo logo-white-bg"/>
+        </div>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Accueil</a></li>
+      <li><a href="#about">À Propos</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape1"></div>
+      <div class="shape shape2"></div>
+      <div class="shape shape3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-sub" data-aos>Étudiant en Informatique</p>
+        <h1 class="hero-name" data-aos>FANOMEZANTSOA<br/><span>Andriniaina Laurent</span></h1>
+        <p class="hero-desc" data-aos>Passionné par le développement web, les systèmes et l'innovation technologique à l'EMIT — Université de Fianarantsoa.</p>
+        <div class="hero-actions" data-aos>
+          <a href="#contact" class="btn btn-primary">Me Contacter</a>
+          <a href="cv.pdf" download class="btn btn-outline"><i class="fas fa-download"></i> Télécharger CV</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://facebook.com/LaurentAndriniaina" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://github.com/Laurent500" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:laurentandriniaina55@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-ring">
+          <img src="monphoto.jpg" alt="FANOMEZANTSOA Andriniaina Laurent" class="profile-img"/>
+        </div>
+        <div class="age-badge">19 ans</div>
+      </div>
+    </div>
+    <div class="scroll-hint"><span></span>Défiler</div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Qui suis-je ?</span>
+        <h2 class="section-title">À Propos de Moi</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-school">
+          <div class="school-card">
+            <img src="photoecolee.png" alt="École EMIT" class="school-img"/>
+            <div class="school-info">
+              <h3>EMIT</h3>
+              <p>École de Management et d'Innovation Technologique</p>
+              <p class="school-location"><i class="fas fa-map-marker-alt"></i> Université de Fianarantsoa</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>Je suis <strong>FANOMEZANTSOA Andriniaina Laurent</strong>, étudiant en informatique à l'EMIT, l'École de Management et d'Innovation Technologique de l'Université de Fianarantsoa, Madagascar.</p>
+          <p>Âgé de 19 ans, je suis passionné par le développement logiciel, les nouvelles technologies et la conception de solutions numériques innovantes. Mon objectif est de contribuer au développement technologique de Madagascar et de la région.</p>
+          <div class="info-grid">
+            <div class="info-item"><i class="fas fa-envelope"></i><span>laurentandriniaina55@gmail.com</span></div>
+            <div class="info-item"><i class="fas fa-phone"></i><span>038 681 3012 / 033 178 2051</span></div>
+            <div class="info-item"><i class="fab fa-facebook-f"></i><span>Laurent Andriniaina</span></div>
+            <div class="info-item"><i class="fab fa-github"></i><span>Laurent 500</span></div>
+          </div>
+          <a href="cv.pdf" download class="btn btn-primary mt"><i class="fas fa-file-pdf"></i> Télécharger mon CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="skills-section section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title">Mes Compétences</h2>
+      </div>
+      <div class="skills-categories">
+
+        <div class="skill-cat">
+          <h3><i class="fas fa-code"></i> Développement Web</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span>HTML5 / CSS3</span><div class="bar"><div class="fill" data-pct="90"></div></div></div>
+            <div class="skill-item"><span>JavaScript</span><div class="bar"><div class="fill" data-pct="80"></div></div></div>
+            <div class="skill-item"><span>PHP</span><div class="bar"><div class="fill" data-pct="70"></div></div></div>
+            <div class="skill-item"><span>Bootstrap / Tailwind</span><div class="bar"><div class="fill" data-pct="75"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-cat">
+          <h3><i class="fas fa-database"></i> Base de Données</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span>MySQL</span><div class="bar"><div class="fill" data-pct="75"></div></div></div>
+            <div class="skill-item"><span>SQL</span><div class="bar"><div class="fill" data-pct="70"></div></div></div>
+            <div class="skill-item"><span>MongoDB</span><div class="bar"><div class="fill" data-pct="55"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-cat">
+          <h3><i class="fas fa-laptop-code"></i> Programmation</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span>Python</span><div class="bar"><div class="fill" data-pct="72"></div></div></div>
+            <div class="skill-item"><span>Java</span><div class="bar"><div class="fill" data-pct="65"></div></div></div>
+            <div class="skill-item"><span>C / C++</span><div class="bar"><div class="fill" data-pct="60"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-cat">
+          <h3><i class="fas fa-tools"></i> Outils & Autres</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span>Git / GitHub</span><div class="bar"><div class="fill" data-pct="78"></div></div></div>
+            <div class="skill-item"><span>Linux</span><div class="bar"><div class="fill" data-pct="65"></div></div></div>
+            <div class="skill-item"><span>UML / Merise</span><div class="bar"><div class="fill" data-pct="68"></div></div></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="soft-skills">
+        <span>Travail en équipe</span>
+        <span>Résolution de problèmes</span>
+        <span>Adaptabilité</span>
+        <span>Esprit analytique</span>
+        <span>Communication</span>
+        <span>Autonomie</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section class="portfolio-section section" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Réalisations</span>
+        <h2 class="section-title">Mon Portfolio</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-globe"></i></div>
+          <h3>Site Web Personnel</h3>
+          <p>Portfolio en ligne responsive avec HTML, CSS et JavaScript vanilla. Design moderne et animations CSS.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-school"></i></div>
+          <h3>Système de Gestion Scolaire</h3>
+          <p>Application de gestion des étudiants, notes et emplois du temps pour établissements d'enseignement.</p>
+          <div class="project-tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>App de Quiz Informatique</h3>
+          <p>Application web interactive de quiz sur des thèmes informatiques avec score et chronomètre.</p>
+          <div class="project-tags"><span>JavaScript</span><span>CSS</span><span>API</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact-section section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Écrire</span>
+        <h2 class="section-title">Laissez un Message</h2>
+      </div>
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <h3>Contactez-moi</h3>
+          <p>N'hésitez pas à me laisser un message ou un commentaire. Je vous répondrai dans les plus brefs délais.</p>
+          <div class="contact-links">
+            <a href="mailto:laurentandriniaina55@gmail.com"><i class="fas fa-envelope"></i> laurentandriniaina55@gmail.com</a>
+            <a href="tel:+261386813012"><i class="fas fa-phone"></i> 038 681 3012</a>
+            <a href="tel:+261331782051"><i class="fas fa-phone"></i> 033 178 2051</a>
+            <a href="https://facebook.com/LaurentAndriniaina" target="_blank"><i class="fab fa-facebook-f"></i> Laurent Andriniaina</a>
+            <a href="https://github.com/Laurent500" target="_blank"><i class="fab fa-github"></i> Laurent 500</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nom complet *</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" required/>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" placeholder="votre@email.com" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Sujet</label>
+            <input type="text" id="subject" name="subject" placeholder="Sujet du message"/>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full">
+            <i class="fas fa-paper-plane"></i> Envoyer le message
+          </button>
+          <div id="formMsg" class="form-feedback"></div>
+        </form>
+      </div>
+
+      <!-- COMMENTS SECTION -->
+      <div class="comments-section">
+        <h3><i class="fas fa-comments"></i> Commentaires des visiteurs</h3>
+        <div id="commentsList" class="comments-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-logos">
+      <img src="logo.png" alt="EMIT" class="footer-logo logo-white-bg"/>
+      <img src="uf.png" alt="UF" class="footer-logo logo-white-bg"/>
+    </div>
+    <p>&copy; 2024 FANOMEZANTSOA Andriniaina Laurent — Tous droits réservés</p>
+    <p>EMIT | Université de Fianarantsoa | Madagascar</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
